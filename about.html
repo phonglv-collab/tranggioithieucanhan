@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giới thiệu — Lê Văn Phong</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-wrap">
+    <a class="brand" href="index.html">
+      <div class="logo">LP</div>
+      <div class="brand-text">
+        <h1 class="site-title">Lê Văn Phong</h1>
+        <p class="site-subtitle">Web học các môn Công nghệ thông tin</p>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" >Trang chủ</a>
+      <a href="courses.html" >Môn học CNTT</a>
+      <a href="about.html" class="active">Giới thiệu</a>
+      <a href="experience.html" >Kinh nghiệm</a>
+      <a href="achievements.html" >Thành tích</a>
+      <a href="contact.html" >Liên hệ/Đăng ký</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="section grid-2">
+  <div>
+    <div class="card">
+      <h2>Giới thiệu về Thầy Lê Văn Phong</h2>
+      <p>Giảng viên Công nghệ thông tin, hiện công tác tại Trường Đại học Đại Nam. 
+      Định hướng giảng dạy chú trọng <em>thực hành</em>, dự án, và kết nối doanh nghiệp.</p>
+      <p>Các mảng chuyên môn: Thiết kế Web & triển khai hệ thống phần mềm, Hệ thống máy tính, 
+      Kiến trúc & Hệ điều hành, Mạng máy tính, Front-End…</p>
+      <a class="btn" href="experience.html">Xem kinh nghiệm</a>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Học vấn & Chứng chỉ</h3>
+    <ul class="check small">
+      <li>Thạc sĩ CNTT — ĐH SPKT Hưng Yên (2014–2016)</li>
+      <li>Tiếng Anh B1 (2016)</li>
+      <li>Sư phạm dạy nghề (2019)</li>
+      <li>Nghiệp vụ sư phạm GV ĐH, CĐ (2021)</li>
+    </ul>
+    <div style="height:10px"></div>
+    <a class="btn ghost" href="achievements.html">Thành tích đã đạt</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <p>© <span id="year"></span> Lê Văn Phong. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="courses.html">Môn học</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+    </nav>
+  </div>
+</footer>
+<div class="live-clock card" aria-live="polite">
+  <div class="row"><div class="time" data-clock-time>00:00:00</div><span class="badge">Giờ hiện tại</span></div>
+  <div class="date small" data-clock-date>Thứ hai, 01/01/2025</div>
+</div>
+<script>document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());</script>
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Môn học CNTT — Lê Văn Phong</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-wrap">
+    <a class="brand" href="index.html">
+      <div class="logo">LP</div>
+      <div class="brand-text">
+        <h1 class="site-title">Lê Văn Phong</h1>
+        <p class="site-subtitle">Web học các môn Công nghệ thông tin</p>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Trang chủ</a>
+      <a href="courses.html" >Môn học CNTT</a>
+      <a href="about.html" >Giới thiệu</a>
+      <a href="experience.html" >Kinh nghiệm</a>
+      <a href="achievements.html" >Thành tích</a>
+      <a href="contact.html" >Liên hệ/Đăng ký</a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <h2>Danh mục Môn học CNTT</h2>
+  <div class="grid-4">
+    <a class="card small" href="course-1.html"><h3>1. Nhập môn CNTT</h3><p>Khái quát ngành, phần cứng/phần mềm, môi trường học tập.</p></a>
+    <a class="card small" href="course-2.html"><h3>2. Lập trình C/C++</h3><p>Cấu trúc điều khiển, hàm, mảng, con trỏ, bài tập lớn.</p></a>
+    <a class="card small" href="course-3.html"><h3>3. Lập trình Python</h3><p>Xử lý dữ liệu, OOP cơ bản, mini project.</p></a>
+    <a class="card small" href="course-4.html"><h3>4. Front-End</h3><p>HTML/CSS/JS, responsive, SPA fundamentals.</p></a>
+    <a class="card small" href="course-5.html"><h3>5. Cơ sở dữ liệu</h3><p>Mô hình ER, SQL Server, tối ưu truy vấn.</p></a>
+    <a class="card small" href="course-6.html"><h3>6. Thiết kế Web & triển khai HT</h3><p>REST, MVC, triển khai thực tế.</p></a>
+    <a class="card small" href="course-7.html"><h3>7. Hệ thống máy tính</h3><p>Kiến trúc, tổ chức máy tính, Assembly cơ bản.</p></a>
+    <a class="card small" href="course-8.html"><h3>8. Mạng máy tính</h3><p>TCP/IP, mô phỏng cấu hình, bài lab.</p></a>
+    <a class="card small" href="course-9.html"><h3>9. Hệ điều hành</h3><p>Process, thread, bộ nhớ, file system.</p></a>
+    <a class="card small" href="course-10.html"><h3>10. Quản lý dự án</h3><p>WBS, Gantt, Agile/Scrum, báo cáo.</p></a>
+    <a class="card small" href="course-11.html"><h3>11. HTTTQL</h3><p>Phân tích thiết kế hệ thống, UML, triển khai.</p></a>
+    <a class="card small" href="course-12.html"><h3>12. Kỹ năng nghề nghiệp</h3><p>CV, phỏng vấn, teamwork, thuyết trình.</p></a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Tài nguyên học tập</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Đề cương & Lộ trình</h3>
+      <p>File PDF/Docx và checklist nội dung cho từng tuần học.</p>
+    </div>
+    <div class="card">
+      <h3>Bài lab thực hành</h3>
+      <p>Có sẵn mã nguồn mẫu, hướng dẫn từng bước, và tiêu chí chấm điểm.</p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <p>© <span id="year"></span> Lê Văn Phong. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="courses.html">Môn học</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+    </nav>
+  </div>
+</footer>
+<div class="live-clock card" aria-live="polite">
+  <div class="row"><div class="time" data-clock-time>00:00:00</div><span class="badge">Giờ hiện tại</span></div>
+  <div class="date small" data-clock-date>Thứ hai, 01/01/2025</div>
+</div>
+<script>document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());</script>
+<script src="script.js"></script>
+
+</body>
+</html>

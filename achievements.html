@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thành tích — Lê Văn Phong</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-wrap">
+    <a class="brand" href="index.html">
+      <div class="logo">LP</div>
+      <div class="brand-text">
+        <h1 class="site-title">Lê Văn Phong</h1>
+        <p class="site-subtitle">Web học các môn Công nghệ thông tin</p>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" >Trang chủ</a>
+      <a href="courses.html" >Môn học CNTT</a>
+      <a href="about.html" >Giới thiệu</a>
+      <a href="experience.html" >Kinh nghiệm</a>
+      <a href="achievements.html" class="active">Thành tích</a>
+      <a href="contact.html" >Liên hệ/Đăng ký</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="section">
+  <h2>Thành tích đã đạt được</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Giảng dạy</h3>
+      <ul class="small">
+        <li>12 năm kinh nghiệm giảng dạy các học phần chuyên ngành CNTT.</li>
+        <li>Nhiều năm liền hoàn thành tốt / xuất sắc nhiệm vụ.</li>
+        <li>Tham gia các cuộc thi: Giáo viên dạy giỏi; Cuộc thi tay nghề của TCGDNN.</li>
+        <li>Đổi mới PPDH, tăng cường ứng dụng CNTT; đóng góp biên soạn học liệu.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Hoạt động cộng đồng</h3>
+      <ul class="small">
+        <li>21 năm hoạt động Đoàn; giữ các chức vụ Ủy viên BCH, Phó Bí thư, Bí thư.</li>
+        <li>Hiến máu, thiện nguyện mùa dịch; hỗ trợ Bệnh viện và Trung tâm người khuyết tật.</li>
+        <li>“Thắp sáng vùng cao 2024” tại Xã Bàn Đạt, H. Phú Bình, T. Thái Nguyên.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <p>© <span id="year"></span> Lê Văn Phong. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="courses.html">Môn học</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+    </nav>
+  </div>
+</footer>
+<div class="live-clock card" aria-live="polite">
+  <div class="row"><div class="time" data-clock-time>00:00:00</div><span class="badge">Giờ hiện tại</span></div>
+  <div class="date small" data-clock-date>Thứ hai, 01/01/2025</div>
+</div>
+<script>document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());</script>
+<script src="script.js"></script>
+
+</body>
+</html>

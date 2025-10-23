@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trang chủ — Web học CNTT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-wrap">
+    <a class="brand" href="index.html">
+      <div class="logo">LP</div>
+      <div class="brand-text">
+        <h1 class="site-title">Lê Văn Phong</h1>
+        <p class="site-subtitle">Web học các môn Công nghệ thông tin</p>
+      </div>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Trang chủ</a>
+      <a href="courses.html" >Môn học CNTT</a>
+      <a href="about.html" >Giới thiệu</a>
+      <a href="experience.html" >Kinh nghiệm</a>
+      <a href="achievements.html" >Thành tích</a>
+      <a href="contact.html" >Liên hệ/Đăng ký</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<section class="hero">
+  <div>
+    <span class="badge">Học CNTT từ cơ bản đến nâng cao</span>
+    <h1>Web học các môn <br/>Công nghệ thông tin</h1>
+    <p class="lead">Tài liệu, bài giảng, bài tập và dự án thực hành dành cho sinh viên ngành CNTT.
+      Học theo lộ trình rõ ràng, ưu tiên thực hành, bám sát nhu cầu doanh nghiệp.</p>
+    <div class="cta">
+      <a class="btn" href="courses.html">Khám phá môn học</a>
+      <a class="btn ghost" href="contact.html">Đăng ký học ngay</a>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Thầy Lê Văn Phong</h3>
+    <p class="small">Giảng viên CNTT — Đại học Đại Nam</p>
+    <ul class="check small">
+      <li>12+ năm kinh nghiệm giảng dạy</li>
+      <li>Thiết kế học liệu thực tiễn</li>
+      <li>Đồng hành cùng sinh viên trong dự án</li>
+    </ul>
+    <div style="height:10px"></div>
+    <a class="btn" href="about.html">Xem hồ sơ giảng dạy</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Môn học nổi bật</h2>
+  <div class="grid">
+    <article class="card course">
+      <div class="icon">FE</div>
+      <div>
+        <h3>Lập trình Front-End</h3>
+        <p class="small">HTML/CSS/JS, responsive, SPA fundamentals, dự án website cá nhân.</p>
+      </div>
+    </article>
+    <article class="card course">
+      <div class="icon">DB</div>
+      <div>
+        <h3>Cơ sở dữ liệu & SQL</h3>
+        <p class="small">Mô hình ER, chuẩn hoá, truy vấn SQL, tối ưu và thực hành trên SQL Server.</p>
+      </div>
+    </article>
+    <article class="card course">
+      <div class="icon">NW</div>
+      <div>
+        <h3>Mạng máy tính</h3>
+        <p class="small">TCP/IP, định tuyến, VLAN, mô phỏng cấu hình và bài lab thực tế.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Vì sao học ở đây?</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Thực chiến</h3>
+      <p>Bài tập và dự án bám sát tình huống thực tế, có checklist & rubric đánh giá rõ ràng.</p>
+    </div>
+    <div class="card">
+      <h3>Có lộ trình</h3>
+      <p>Kiến thức được sắp xếp từ nền tảng đến nâng cao, có đề cương & mốc kiểm tra.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <p>© <span id="year"></span> Lê Văn Phong. All rights reserved.</p>
+    <nav class="footer-nav">
+      <a href="index.html">Trang chủ</a>
+      <a href="courses.html">Môn học</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+    </nav>
+  </div>
+</footer>
+<div class="live-clock card" aria-live="polite">
+  <div class="row"><div class="time" data-clock-time>00:00:00</div><span class="badge">Giờ hiện tại</span></div>
+  <div class="date small" data-clock-date>Thứ hai, 01/01/2025</div>
+</div>
+<script>document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());</script>
+<script src="script.js"></script>
+
+</body>
+</html>
